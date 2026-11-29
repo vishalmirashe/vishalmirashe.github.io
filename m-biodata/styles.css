@@ -1313,8 +1313,7 @@ body.marathi .material-symbols-outlined {
     }
 
     .footer {
-        align-items: flex-start;
-        flex-direction: column;
+        align-items: center;
         gap: 10px;
     }
 
