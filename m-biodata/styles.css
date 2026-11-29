@@ -1572,8 +1572,9 @@ html.zoomed-out .gallery-head h2 {
 
 @media (max-width: 420px) {
     .gallery-wrap .gallery {
-        grid-template-rows: repeat(3, clamp(190px, 57vw, 245px)) !important;
+        grid-template-rows: repeat(3, clamp(420px, 56vw, 500px)) !important;
         gap: 8px !important;
+        grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
     }
 
     .gallery-wrap .gallery > .gallery-item {
