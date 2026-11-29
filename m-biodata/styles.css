@@ -1318,8 +1318,9 @@ body.marathi .material-symbols-outlined {
     }
 
     .floating-lang {
-        top: 12px;
-        right: 12px;
+         top: unset;
+         bottom: 12px;
+         right: 12px;
     }
 
     .language-card {
