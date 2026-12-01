@@ -1343,7 +1343,7 @@ body.marathi .material-symbols-outlined {
 
 @media (max-width: 420px) {
     .rows {
-        grid-template-columns: 95px minmax(0,1fr);
+        grid-template-columns: 95px minmax(0,2fr);
         gap: 8px;
     }
 
@@ -1574,7 +1574,7 @@ html.zoomed-out .gallery-head h2 {
     .gallery-wrap .gallery {
         grid-template-rows: repeat(2, clamp(420px, 56vw, 500px)) !important;
         gap: 8px !important;
-        grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     }
 
     .gallery-wrap .gallery > .gallery-item {
