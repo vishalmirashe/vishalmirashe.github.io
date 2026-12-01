@@ -1516,7 +1516,7 @@ html.zoomed-out .gallery-head h2 {
    ========================================================= */
 .gallery-wrap .gallery {
     display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
     grid-template-rows: repeat(1, clamp(260px, 30vw, 360px)) !important;
     grid-auto-rows: unset !important;
     gap: 14px !important;
