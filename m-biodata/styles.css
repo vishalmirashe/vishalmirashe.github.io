@@ -1562,14 +1562,6 @@ html.zoomed-out .gallery-head h2 {
     filter: none;
 }
 
-@media (max-width: 760px) {
-    .gallery-wrap .gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-        grid-template-rows: repeat(3, clamp(220px, 56vw, 300px)) !important;
-        gap: 11px !important;
-    }
-}
-
 @media (max-width: 420px) {
     .gallery-wrap .gallery {
         grid-template-rows: repeat(2, clamp(420px, 56vw, 500px)) !important;
